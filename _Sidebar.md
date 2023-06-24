@@ -1,2 +1,2 @@
 - [Git flow](Git_flow)
-- [Commit rules](Commit_rule)
+- [Commit rules](Commit_rules)
